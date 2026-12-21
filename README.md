@@ -1,47 +1,36 @@
-Hi, I'm Douglas Chiemela! 👋 👋
+## Hi, I'm Douglas 👋
 
-Welcome to my GitHub profile! I'm a Django Developer with over 4 years of experience building scalable, secure, and user-centric web applications. Passionate about leveraging the power of Python and Django to create impactful digital solutions.
+**Senior Backend Engineer · Python / Django**
 
-🔭 I’m currently working on
+I build reliable backends for products that handle real money, real devices and real users. For 4+ years I've worked across fintech, IoT, construction tech, real estate and SaaS, focusing on clean service-layer architecture, transaction-safe payments and fast, well-documented REST APIs.
 
-    A Django-powered e-commerce platform for selling digital products.
-    Seamless payment gateway integrations (Paystack, NOWPayments, etc.).
-    Custom admin dashboards for efficient data management.
+🌍 Nigeria · Remote (UTC+1) &nbsp;·&nbsp; 💼 Available for freelance projects and full-time roles
 
-👯 I’m looking to collaborate on
+**Portfolio:** [gentility01.github.io/dougterium](https://gentility01.github.io/dougterium/)
 
-    Open-source Django projects that solve real-world problems.
-    Backend-heavy projects where I can contribute to robust architecture and API design.
-    Building tools or libraries for Django developers.
+---
 
-🚀 About Me
+### Where my code lives
 
-    💻 Django Specialist: Skilled in crafting dynamic and secure applications using Django's powerful framework.
-    🌐 Web Enthusiast: Passionate about full-stack development with a focus on backend engineering.
-    🔧 Problem Solver: Adept at debugging, optimizing, and delivering high-quality code.
-    🛠️ Tech Stack:
-        Backend: Django, Django REST Framework, Python
-        Frontend: HTML, CSS, Bootstrap, JavaScript
-        Database: PostgreSQL, MySQL, SQLite
-        Tools & Platforms: Docker, Git, GitHub, CI/CD
+Most of my production work is in **private client repositories**, so it doesn't appear here. My portfolio has case studies for each project, and the activity graph below includes those private contributions.
 
-🛠️ Projects and Contributions
+### Selected work
 
-Here’s a snapshot of some projects I’ve worked on:
+| Product | Domain | What I built |
+| --- | --- | --- |
+| [Thrifto](https://thrifto.com.ng/) | Fintech | Backend architecture and a wallet-style ledger for group savings, with atomic, concurrency-safe balance changes |
+| [Riinox](https://riinox.net/home) | Business SaaS | DRF APIs and PostgreSQL data models for sales, inventory, payments, staff and multi-branch businesses |
+| [Onsite](https://onsite.kleeth.io/) | Construction tech | Backend for AI features (daily-log summaries and log automation), audit trails, report snapshots and centralised permissions |
+| Watti | IoT | Real-time communication with smart energy meters over MQTT, with Redis pub/sub for telemetry |
+| [TravelMate](https://travelmateglo.com/) | Travel | Booking APIs integrating third-party flight and hotel providers |
 
-    E-commerce Web Application: Built a secure and scalable Django-based platform for digital product sales.
-    Payment Gateway Integration: Successfully implemented Flutterwave and NOWPayments for seamless transactions.
-    Custom Admin Dashboards: Designed user-friendly dashboards for data management and analytics.
-    School management system: Colaborated with expertize to work on a professional school management system
-    Home service management system: Collborated with best teams to work on Home service application
+### What I work with
 
-🤝 Let's Connect
+- **Backend:** Python, Django, Django REST Framework, Celery, service-layer design, JWT and RBAC
+- **Data:** PostgreSQL, MySQL, Redis, query optimisation, indexing, caching
+- **Real-time and integrations:** MQTT, Redis pub/sub, webhooks, Paystack, NowPayments, Cloudinary, AI integration
+- **DevOps:** Docker, CI/CD, AWS (EC2, S3), Render, Git
 
-    LinkedIn: (https://www.linkedin.com/in/chiemeladouglas/?trk=opento_sprofile_details)
-    Portfolio: (https://gentility01.github.io/Doug-Tech/)
-    Email: (mastergentility5@gmail.com)
+### Get in touch
 
-⚡ Fun fact
-
-I believe coding is like a puzzle—solving bugs feels like finding the last missing piece!
-
+📧 [douglaschiemela1@gmail.com](mailto:douglaschiemela1@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/chiemeladouglas) &nbsp;·&nbsp; 🌐 [Portfolio](https://gentility01.github.io/dougterium/)
